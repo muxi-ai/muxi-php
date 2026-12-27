@@ -6,5 +6,5 @@ namespace Muxi;
 
 final class Version
 {
-    public const VERSION = '1.20260713.0';
+    public const VERSION = '1.20261227.0';
 }
